@@ -3,6 +3,12 @@
 ## Project Overview
 LINE 貼圖製作工具（React + Vite），從角色設定→AI 生成貼圖→去背→裁切→打包下載的一站式流程。使用 Gemini API 生成圖片描述與文字風格，Imagen API 生成角色和貼圖圖片（也支援 gpt-image-2）。資料存 localStorage + IndexedDB，並透過 vite-plugin-local-save 同步到本地檔案。Outputs go/nogo sticker images, zip downloads.
 
+## Git / PR 規則
+- 這個 repo 是 fork，上游是 `scorpioliu0953/line_sticker_create`（別人的 repo）。**絕對不要對上游開 PR、留言或做任何操作。**
+- PR 一律開在自己的 repo：`gh pr create --repo b02902131/line_sticker_create ...`，每次都明寫 `--repo`，不要靠預設。
+- `local/` 是另一個 repo `b02902131/stampmill-local`（private），PR 也一樣明寫 `--repo`。
+- 業主授權：這個 side project 的 PR 不用等 review，可以直接 merge。
+
 ## Handoff — 2026-04-24 (afternoon)
 
 ### Branch: `main`
